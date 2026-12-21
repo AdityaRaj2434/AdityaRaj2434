@@ -22,6 +22,8 @@ I'm a **Python & Generative AI engineer** from Hyderabad who builds agentic syst
 
 <a href="https://adityaraj2434.github.io/aditya-portfolio/"><img src="./assets/card-portfolio.svg" alt="Interactive portfolio — 3D scenes and a live RAG sandbox" width="100%" /></a>
 
+<a href="https://github.com/AdityaRaj2434/FakeCurrencyDetection"><img src="./assets/card-fake-currency.svg" alt="Fake Currency Detection — CNN banknote verification" width="100%" /></a>
+
 ## What I work with
 
 | | |
