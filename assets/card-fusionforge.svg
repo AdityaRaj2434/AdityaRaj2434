@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="248" viewBox="0 0 1200 248" role="img" aria-label="FusionForge AI">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#101527"/><stop offset="1" stop-color="#0B0E17"/>
+    </linearGradient>
+    <radialGradient id="glow" cx=".5" cy=".5" r=".5">
+      <stop offset="0" stop-color="#4D6BFF" stop-opacity=".26"/><stop offset="1" stop-color="#4D6BFF" stop-opacity="0"/>
+    </radialGradient>
+    <clipPath id="clip"><rect width="1200" height="248" rx="20"/></clipPath>
+  </defs>
+  <style>
+    .serif { font-family: Georgia, 'Playfair Display', 'Times New Roman', serif; } .sans { font-family: -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif; } .mono { font-family: 'JetBrains Mono', 'SF Mono', Consolas, 'Courier New', monospace; }
+    @keyframes dash { to { stroke-dashoffset: -28; } }
+    .flow { stroke-dasharray: 5 9; animation: dash 1.6s linear infinite; }
+    @keyframes pulse { 0%,100% { opacity:1; } 50% { opacity:.3; } }
+    .pulse { animation: pulse 2.4s ease-in-out infinite; }
+    @keyframes spin { from { transform:rotate(0deg); } to { transform:rotate(360deg); } }
+    .spin { transform-origin: 1052px 124px; animation: spin 40s linear infinite; }
+  </style>
+  <g clip-path="url(#clip)">
+    <rect width="1200" height="248" fill="url(#bg)"/>
+    <circle cx="1080" cy="30" r="240" fill="url(#glow)"/>
+    <rect x="0" y="0" width="5" height="248" fill="#4D6BFF"/>
+    <text x="46" y="72" class="mono" font-size="19" letter-spacing="2" fill="#4D6BFF">01</text>
+    <text x="150" y="80" class="serif" font-size="45" fill="#F4EFE6">FusionForge AI</text>
+    <text x="150" y="128" class="sans" font-size="20.5" fill="#9AA3B8">My B.Tech major project (team lead) &#8212; a multi-agent platform with RAG document</text><text x="150" y="158" class="sans" font-size="20.5" fill="#9AA3B8">Q&amp;A, Python execution, web search and YouTube summarisation in one workspace.</text>
+    <text x="150" y="216" class="mono" font-size="14.5" letter-spacing="1.6" fill="#F4EFE6" opacity=".85">PYTHON &#183; LANGCHAIN &#183; FAISS &#183; STREAMLIT</text>
+    <text x="1152" y="216" text-anchor="end" class="mono" font-size="14.5" letter-spacing="1.2" fill="#9AA3B8">TAYLOR &amp; FRANCIS CHAPTER</text>
+    
+    <g>
+      <path class="flow" d="M1052 124 L986 66 M1052 124 L1118 66 M1052 124 L986 182 M1052 124 L1118 182" stroke="#3D4E8A" stroke-width="1.4" fill="none"/>
+      <circle cx="986" cy="66" r="7" fill="#4D6BFF"/><circle cx="1118" cy="66" r="7" fill="#FF5A36"/>
+      <circle cx="986" cy="182" r="7" fill="#F4EFE6"/><circle cx="1118" cy="182" r="7" fill="#4D6BFF"/>
+      <circle cx="1052" cy="124" r="17" fill="#121830" stroke="#4D6BFF" stroke-width="1.5"/>
+      <circle class="pulse" cx="1052" cy="124" r="5" fill="#F4EFE6"/>
+    </g>
+  </g>
+  <rect width="1198" height="246" x="1" y="1" rx="19" fill="none" stroke="#232A3F"/>
+</svg>

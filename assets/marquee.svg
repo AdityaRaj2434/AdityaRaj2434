@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="58" viewBox="0 0 1200 58" role="img" aria-label="Tech stack">
+  <defs><clipPath id="clip"><rect width="1200" height="58" rx="14"/></clipPath></defs>
+  <style>
+    .mono { font-family: 'JetBrains Mono', 'SF Mono', Consolas, 'Courier New', monospace; }
+    @keyframes scroll { from { transform:translateX(0); } to { transform:translateX(-1600px); } }
+    .track { animation: scroll 26s linear infinite; }
+  </style>
+  <g clip-path="url(#clip)">
+    <rect width="1200" height="58" fill="#0E1220"/>
+    <g class="track mono" font-size="16" letter-spacing="3" fill="#9AA3B8">
+      <text x="0" y="37" textLength="1600" lengthAdjust="spacingAndGlyphs">PYTHON &#183; LANGCHAIN &#183; LANGGRAPH &#183; RAG &#183; FAISS &#183; OPENAI &#183; CLAUDE &#183; GEMINI &#183; FASTAPI &#183; STREAMLIT &#183; OPENCV &#183; SQL &#183; PYTHON &#183; LANGCHAIN &#183; LANGGRAPH &#183; RAG &#183; FAISS &#183; OPENAI &#183; CLAUDE &#183; GEMINI &#183; FASTAPI &#183; STREAMLIT &#183; OPENCV &#183; SQL &#183; </text>
+      <text x="1600" y="37" textLength="1600" lengthAdjust="spacingAndGlyphs">PYTHON &#183; LANGCHAIN &#183; LANGGRAPH &#183; RAG &#183; FAISS &#183; OPENAI &#183; CLAUDE &#183; GEMINI &#183; FASTAPI &#183; STREAMLIT &#183; OPENCV &#183; SQL &#183; PYTHON &#183; LANGCHAIN &#183; LANGGRAPH &#183; RAG &#183; FAISS &#183; OPENAI &#183; CLAUDE &#183; GEMINI &#183; FASTAPI &#183; STREAMLIT &#183; OPENCV &#183; SQL &#183; </text>
+    </g>
+    <rect x="0" y="0" width="90" height="58" fill="#0E1220" opacity=".0"/>
+  </g>
+  <rect width="1198" height="56" x="1" y="1" rx="13" fill="none" stroke="#232A3F"/>
+</svg>

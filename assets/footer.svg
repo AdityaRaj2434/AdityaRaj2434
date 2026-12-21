@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="132" viewBox="0 0 1200 132" role="img" aria-label="Building AI systems that solve real-world problems, not just demos">
+  <defs>
+    <linearGradient id="bar" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#FF5A36"/><stop offset=".5" stop-color="#8A5CFF"/><stop offset="1" stop-color="#4D6BFF"/>
+    </linearGradient>
+    <clipPath id="clip"><rect width="1200" height="132" rx="20"/></clipPath>
+  </defs>
+  <style>
+    .serif { font-family: Georgia, 'Playfair Display', 'Times New Roman', serif; } .mono { font-family: 'JetBrains Mono', 'SF Mono', Consolas, 'Courier New', monospace; }
+    @keyframes slide { from { transform:translateX(-320px); } to { transform:translateX(1200px); } }
+    .sheen { animation: slide 7s ease-in-out infinite; }
+  </style>
+  <g clip-path="url(#clip)">
+    <rect width="1200" height="132" fill="#0B0E17"/>
+    <text x="600" y="62" text-anchor="middle" class="serif" font-size="29" font-style="italic" fill="#F4EFE6">&#8220;Building AI systems that solve real-world problems &#8212; not just demos.&#8221;</text>
+    <text x="600" y="98" text-anchor="middle" class="mono" font-size="13.5" letter-spacing="3" fill="#9AA3B8">ADITYA RAJ &#183; HYDERABAD &#183; @ADITYARAJ2434</text>
+    <rect x="0" y="126" width="1200" height="6" fill="url(#bar)"/>
+    <rect class="sheen" x="0" y="126" width="300" height="6" fill="#FFFFFF" opacity=".35"/>
+  </g>
+  <rect width="1198" height="130" x="1" y="1" rx="19" fill="none" stroke="#232A3F"/>
+</svg>

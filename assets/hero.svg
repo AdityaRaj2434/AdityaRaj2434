@@ -1,0 +1,114 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440" role="img" aria-label="Aditya Raj — Python Developer and Generative AI Engineer">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0D1120"/><stop offset=".55" stop-color="#0B0E17"/><stop offset="1" stop-color="#0A0D18"/>
+    </linearGradient>
+    <radialGradient id="glow" cx=".5" cy=".5" r=".5">
+      <stop offset="0" stop-color="#2B4BFF" stop-opacity=".38"/><stop offset="1" stop-color="#2B4BFF" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glow2" cx=".5" cy=".5" r=".5">
+      <stop offset="0" stop-color="#FF5A36" stop-opacity=".20"/><stop offset="1" stop-color="#FF5A36" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="bar" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#4D6BFF"/><stop offset=".6" stop-color="#8A5CFF"/><stop offset="1" stop-color="#FF5A36"/>
+    </linearGradient>
+    <pattern id="dots" width="26" height="26" patternUnits="userSpaceOnUse">
+      <circle cx="1.4" cy="1.4" r="1.4" fill="#FFFFFF" opacity=".055"/>
+    </pattern>
+    <clipPath id="clip"><rect width="1200" height="440" rx="24"/></clipPath>
+  </defs>
+  <style>
+    .serif { font-family: Georgia, 'Playfair Display', 'Times New Roman', serif; }
+    .sans  { font-family: -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif; }
+    .mono  { font-family: 'JetBrains Mono', 'SF Mono', Consolas, 'Courier New', monospace; }
+    @keyframes rise { from { opacity:0; transform:translateY(16px); } to { opacity:1; transform:translateY(0); } }
+    .r1 { animation: rise .8s ease both; }
+    .r2 { animation: rise .8s .12s ease both; }
+    .r3 { animation: rise .8s .24s ease both; }
+    .r4 { animation: rise .8s .36s ease both; }
+    .r5 { animation: rise .8s .48s ease both; }
+    @keyframes pulse { 0% { opacity:1; } 50% { opacity:.25; } 100% { opacity:1; } }
+    .pulse { animation: pulse 2s ease-in-out infinite; }
+    @keyframes spin { from { transform:rotate(0deg); } to { transform:rotate(360deg); } }
+    @keyframes spinr { from { transform:rotate(360deg); } to { transform:rotate(0deg); } }
+    .orbit { transform-origin: 975px 205px; animation: spin 46s linear infinite; }
+    .orbit2 { transform-origin: 975px 205px; animation: spinr 64s linear infinite; }
+    @keyframes dash { to { stroke-dashoffset: -28; } }
+    .flow { stroke-dasharray: 5 9; animation: dash 1.6s linear infinite; }
+    @keyframes word { 0%,22% { opacity:1; transform:translateY(0); } 27%,97% { opacity:0; transform:translateY(-9px); } 100% { opacity:0; } }
+    .w { opacity:0; animation: word 10s ease-in-out infinite; }
+    .w1 { animation-delay: 0s; } .w2 { animation-delay: 2.5s; }
+    .w3 { animation-delay: 5s; } .w4 { animation-delay: 7.5s; }
+    @keyframes slide { from { transform:translateX(-320px); } to { transform:translateX(1200px); } }
+    .sheen { animation: slide 7s ease-in-out infinite; }
+  </style>
+  <g clip-path="url(#clip)">
+    <rect width="1200" height="440" fill="url(#bg)"/>
+    <rect width="1200" height="440" fill="url(#dots)"/>
+    <circle cx="1010" cy="60" r="340" fill="url(#glow)"/>
+    <circle cx="90" cy="430" r="260" fill="url(#glow2)"/>
+
+    <!-- agent-graph motif -->
+    <g opacity=".95">
+      <g class="orbit2">
+        <circle cx="975" cy="205" r="152" fill="none" stroke="#232A3F" stroke-width="1.2"/>
+        <circle cx="975" cy="53" r="4" fill="#FF5A36"/>
+        <circle cx="843" cy="281" r="3" fill="#9AA3B8"/>
+      </g>
+      <g class="orbit">
+        <circle cx="975" cy="205" r="108" fill="none" stroke="#2C3A66" stroke-width="1.2" stroke-dasharray="2 7"/>
+        <circle cx="1083" cy="205" r="5" fill="#4D6BFF"/>
+        <circle cx="921" cy="112" r="3.5" fill="#F4EFE6"/>
+        <circle cx="921" cy="298" r="3.5" fill="#FF5A36"/>
+      </g>
+      <path class="flow" d="M975 205 L1083 205 M975 205 L921 112 M975 205 L921 298" stroke="#3D4E8A" stroke-width="1.4" fill="none"/>
+      <circle cx="975" cy="205" r="30" fill="#121830" stroke="#4D6BFF" stroke-width="1.4"/>
+      <text x="975" y="214" text-anchor="middle" class="serif" font-size="27" font-style="italic" fill="#F4EFE6">A</text>
+    </g>
+
+    <!-- top label -->
+    <g class="r1">
+      <circle class="pulse" cx="72" cy="66" r="5.5" fill="#3DD68C"/>
+      <text x="90" y="71" class="mono" font-size="15" letter-spacing="3.2" fill="#9AA3B8">HYDERABAD, INDIA &#183; OPEN TO PYTHON / GENAI ROLES</text>
+    </g>
+
+    <!-- name -->
+    <text class="r2 serif" x="66" y="178" font-size="104" fill="#F4EFE6" letter-spacing="-1">Aditya <tspan font-style="italic" fill="#4D6BFF">Raj</tspan></text>
+
+    <!-- role -->
+    <text class="r3 sans" x="70" y="226" font-size="27" font-weight="600" fill="#F4EFE6">Python Developer <tspan fill="#FF5A36">&#8212;</tspan> Generative AI Engineer</text>
+
+    <!-- rotating line -->
+    <g class="r4">
+      <text x="70" y="272" class="sans" font-size="22" fill="#9AA3B8">I build</text>
+      <g class="sans" font-size="22" font-weight="600">
+        <text class="w w1" x="142" y="272" fill="#F4EFE6">multi-agent AI systems.</text>
+        <text class="w w2" x="142" y="272" fill="#F4EFE6">RAG pipelines over real documents.</text>
+        <text class="w w3" x="142" y="272" fill="#F4EFE6">voice-first AI companions.</text>
+        <text class="w w4" x="142" y="272" fill="#F4EFE6">LLM apps people actually use.</text>
+      </g>
+    </g>
+
+    <!-- chips -->
+    <g class="r5 mono" font-size="14.5">
+      <g>
+        <rect x="70" y="308" width="128" height="36" rx="18" fill="none" stroke="#232A3F"/>
+        <text x="134" y="331" text-anchor="middle" fill="#F4EFE6">LangChain</text>
+        <rect x="210" y="308" width="128" height="36" rx="18" fill="none" stroke="#232A3F"/>
+        <text x="274" y="331" text-anchor="middle" fill="#F4EFE6">LangGraph</text>
+        <rect x="350" y="308" width="76" height="36" rx="18" fill="none" stroke="#232A3F"/>
+        <text x="388" y="331" text-anchor="middle" fill="#F4EFE6">RAG</text>
+        <rect x="438" y="308" width="86" height="36" rx="18" fill="none" stroke="#232A3F"/>
+        <text x="481" y="331" text-anchor="middle" fill="#F4EFE6">FAISS</text>
+        <rect x="536" y="308" width="104" height="36" rx="18" fill="none" stroke="#232A3F"/>
+        <text x="588" y="331" text-anchor="middle" fill="#F4EFE6">FastAPI</text>
+        <rect x="652" y="308" width="104" height="36" rx="18" fill="none" stroke="#232A3F"/>
+        <text x="704" y="331" text-anchor="middle" fill="#F4EFE6">Python</text>
+      </g>
+    </g>
+
+    <rect x="0" y="434" width="1200" height="6" fill="url(#bar)"/>
+    <rect class="sheen" x="0" y="434" width="300" height="6" fill="#FFFFFF" opacity=".35"/>
+  </g>
+  <rect width="1198" height="438" x="1" y="1" rx="23" fill="none" stroke="#232A3F"/>
+</svg>

@@ -1,503 +1,63 @@
-<!-- ========================= -->
-<!--         HEADER            -->
-<!-- ========================= -->
+<img src="./assets/hero.svg" alt="Aditya Raj — Python Developer and Generative AI Engineer, Hyderabad" width="100%" />
 
-<h1 align="center">
-Hi, I'm <span style="color:#58A6FF;">Aditya Raj</span>
-</h1>
+I'm a **Python & Generative AI engineer** from Hyderabad who builds agentic systems — the kind that retrieve, reason, call tools and finish tasks, not just chat. My major project, **FusionForge AI**, became a published Taylor & Francis book chapter, and right now I'm building **Zero**, a voice-first AI companion for Android.
 
-<h3 align="center">
-Python Developer • Generative AI Engineer • Agentic AI Builder
-</h3>
-
-<p align="center">
-<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=28&pause=1000&color=58A6FF&center=true&vCenter=true&width=900&lines=Generative+AI+Engineer;Python+Developer;Building+Production+AI+Systems;LangChain+%7C+RAG+%7C+FAISS;OpenAI+%7C+Claude+%7C+Gemini;Agentic+AI+Developer" />
-</p>
-
----
-
-<p align="center">
-
-💡 Building intelligent AI systems using Python, LangChain, RAG Pipelines, Vector Databases, Multi-Agent Workflows and Large Language Models.
-
-</p>
-
----
-# 💼 Open For
-
-```text
-✔ Python Developer
-
-✔ Generative AI Engineer
-
-✔ AI Engineer
-
-✔ Backend Developer
-
-✔ Agentic AI Developer
-```
----
-
-# 🚀 About Me
-
-```diff
-+ 🤖 Generative AI Engineer
-
-+ 🐍 Python Developer
-
-+ 📖 Published Researcher (Taylor & Francis)
-
-+ 🏆 1st Prize Winner – Python Full Stack Hackathon
-
-+ 💼 Looking for Python / GenAI Opportunities
-
-+ 🌱 Currently Building Production AI Applications
-```
-
----
-
-# 🔥 Current Focus
-
-<table>
-
-<tr>
-
-<td width="50%">
-
-### 🤖 Building
-
-- Agentic Voice AI Assistant
-- Production RAG Pipelines
-- LangGraph Workflows
-- AI Agents
-- FastAPI Backend
-
-</td>
-
-<td width="50%">
-
-### 🎯 Learning
-
-- MCP Servers
-- Advanced LangGraph
-- CrewAI
-- Multi-Agent Architecture
-- AI Deployment
-
-</td>
-
-</tr>
-
-</table>
-
----
-
-<!-- ========================= -->
-<!--       TECH STACK          -->
-<!-- ========================= -->
-
-# 🛠️ Tech Stack
-
-<div align="center">
-
-## 🤖 Generative AI
+**Open to:** Python Developer · Generative AI Engineer · AI Engineer roles — immediate joiner, based in Hyderabad, open to remote across India.
 
 <p>
-
-<img src="https://img.shields.io/badge/LangChain-000000?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/LangGraph-0A66C2?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/RAG-6E40C9?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/FAISS-7B68EE?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Prompt%20Engineering-FF6B6B?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/AI%20Agents-009688?style=for-the-badge"/>
-
+  <a href="https://adityaraj2434.github.io/aditya-portfolio/"><img src="https://img.shields.io/badge/Portfolio-2B4BFF?style=flat-square&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
+  <a href="https://www.linkedin.com/in/adityaraj2434/"><img src="https://img.shields.io/badge/LinkedIn-0B0E17?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="mailto:adirajad2629@gmail.com"><img src="https://img.shields.io/badge/Email-FF5A36?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
 </p>
 
----
+<img src="./assets/marquee.svg" alt="Python · LangChain · LangGraph · RAG · FAISS · OpenAI · Claude · Gemini · FastAPI · Streamlit · OpenCV · SQL" width="100%" />
 
-## 🧠 LLM APIs
+## Selected work
+
+<a href="https://github.com/AdityaRaj2434/FusionForgeAI"><img src="./assets/card-fusionforge.svg" alt="FusionForge AI — multi-agent platform with RAG document Q&A" width="100%" /></a>
+
+<a href="https://github.com/AdityaRaj2434/awesome-muse-ai-skills"><img src="./assets/card-awesome-skills.svg" alt="Awesome Muse AI Skills — 52 agent skills with install guides" width="100%" /></a>
+
+<img src="./assets/card-zero.svg" alt="Zero — voice-first AI companion for Android, in development" width="100%" />
+
+<a href="https://adityaraj2434.github.io/aditya-portfolio/"><img src="./assets/card-portfolio.svg" alt="Interactive portfolio — 3D scenes and a live RAG sandbox" width="100%" /></a>
+
+## What I work with
+
+| | |
+|---|---|
+| **Generative AI** | LangChain · LangGraph · RAG pipelines · FAISS / vector stores · multi-agent workflows · prompt engineering |
+| **LLM APIs** | OpenAI · Claude · Gemini · Hugging Face |
+| **Backend** | Python · FastAPI · Flask · Streamlit · SQL / MySQL |
+| **Also** | OpenCV · Pandas · NumPy · HTML / CSS / JavaScript · Git & GitHub |
 
 <p>
-
-<img src="https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white"/>
-
-<img src="https://img.shields.io/badge/Claude-D97706?style=for-the-badge"/>
-
-<img src="https://img.shields.io/badge/Google%20Gemini-4285F4?style=for-the-badge&logo=google&logoColor=white"/>
-
-<img src="https://img.shields.io/badge/HuggingFace-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black"/>
-
+  <img src="https://skillicons.dev/icons?i=python,fastapi,flask,git,github,vscode,mysql,html,css,js&theme=dark" alt="Python, FastAPI, Flask, Git, GitHub, VS Code, MySQL, HTML, CSS, JavaScript" />
 </p>
 
----
+## The record
 
-## 🐍 Python Development
+| | |
+|---|---|
+| **Published researcher** | Co-author, Taylor & Francis book chapter (2025) — [DOI: 10.1201/9781003675242-35](https://doi.org/10.1201/9781003675242-35) |
+| **Hackathon winner** | 1st Prize, 24-Hour Python Full-Stack Hackathon (Brainovision, 2023) |
+| **Education** | B.Tech, Computer Science Engineering — KG Reddy College, Hyderabad (2021–2025) |
+| **Languages** | English (IELTS C1) · Hindi · Telugu · Bhojpuri |
 
-<p>
+## Currently
 
-<img src="https://skillicons.dev/icons?i=python"/>
+- Building **Zero** — a hands-free, voice-first AI companion that operates an Android phone
+- Going deeper on **MCP servers**, advanced LangGraph patterns and multi-agent architecture
+- Curating [**awesome-muse-ai-skills**](https://github.com/AdityaRaj2434/awesome-muse-ai-skills) — new skills added as I battle-test them
 
-<img src="https://skillicons.dev/icons?i=fastapi"/>
-
-<img src="https://skillicons.dev/icons?i=flask"/>
-
-<img src="https://skillicons.dev/icons?i=vscode"/>
-
-<img src="https://skillicons.dev/icons?i=git"/>
-
-<img src="https://skillicons.dev/icons?i=github"/>
-
-</p>
-
----
-
-## 💾 Database
-
-<p>
-
-<img src="https://skillicons.dev/icons?i=mysql"/>
-
-<img src="https://img.shields.io/badge/SQL-336791?style=for-the-badge"/>
-
-</p>
-
----
-
-## 🌐 Web Development
-
-<p>
-
-<img src="https://skillicons.dev/icons?i=html"/>
-
-<img src="https://skillicons.dev/icons?i=css"/>
-
-<img src="https://skillicons.dev/icons?i=javascript"/>
-
-</p>
-
----
-
-## 📚 Libraries
-
-<p>
-
-<img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas"/>
-
-<img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy"/>
-
-<img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv"/>
-
-</p>
-
-</div>
-
----
-
-# 💪 Core Expertise
-
-| Skill | Level |
-|-------|------|
-| 🐍 Python | ████████████ 95% |
-| 🤖 Generative AI | ████████████ 95% |
-| 🧠 Prompt Engineering | ███████████ 92% |
-| 📚 RAG Pipelines | ███████████ 92% |
-| ⚡ LangChain | ███████████ 90% |
-| 🔥 AI Agents | ██████████ 88% |
-| 💾 SQL | █████████ 80% |
-| 🌐 Frontend | ███████ 65% |
-
----
-
-# ⚙️ Currently Working With
-
-```text
-Python
-   │
-   ├── LangChain
-   ├── LangGraph
-   ├── OpenAI
-   ├── Claude
-   ├── Gemini
-   ├── FAISS
-   ├── FastAPI
-   ├── Streamlit
-   ├── SQL
-   └── GitHub
-```
-
----
-
-<!-- ========================= -->
-<!--     FEATURED PROJECTS     -->
-<!-- ========================= -->
-
-# 🚀 Featured Projects
-
-<p align="center">
-<i>Some of the AI systems and applications I've built.</i>
-</p>
-
----
-
-# 🤖 Fusion Forge — Agentic AI Platform
-
-<img align="right" width="320" src="https://raw.githubusercontent.com/github/explore/main/topics/artificial-intelligence/artificial-intelligence.png">
-
-### 🚀 Overview
-
-Fusion Forge is a production-inspired multi-agent AI platform capable of understanding documents, executing Python code, retrieving real-time information, and answering questions using Retrieval-Augmented Generation (RAG).
-
-### ✨ Features
-
-✅ Multi-Agent Architecture
-
-✅ LangChain Orchestration
-
-✅ RAG Pipeline
-
-✅ FAISS Vector Store
-
-✅ Document Question Answering
-
-✅ Python Code Execution
-
-✅ AI Chat Assistant
-
-✅ YouTube Video Summarization
-
-✅ Web Search Integration
-
----
-
-### 🛠️ Tech Stack
-
-`Python`
-
-`LangChain`
-
-`FAISS`
-
-`Streamlit`
-
-`OpenAI`
-
-`Claude`
-
-`Gemini`
-
-`RAG`
-
----
-
-### 📌 Highlights
-
-- 🔹 Context-aware document understanding
-- 🔹 Persistent conversation memory
-- 🔹 Autonomous tool selection
-- 🔹 Secure Python execution
-- 🔹 Production-ready architecture
-
-<br>
-
-
----
-
-# 🎙️ Agentic Voice AI Assistant *(Currently Building)*
-
-<img align="right" width="300" src="https://raw.githubusercontent.com/github/explore/main/topics/python/python.png">
-
-A Jarvis-inspired autonomous AI assistant capable of interacting using voice, reasoning through tasks, using external tools, and remembering previous conversations.
-
-### 🚀 Features
-
-🎤 Speech-to-Text
-
-🧠 LLM Reasoning
-
-🔧 Tool Calling
-
-📄 Document Retrieval
-
-🌐 Internet Search
-
-🧮 Python Execution
-
-🗂️ Long-Term Memory
-
-🔊 Text-to-Speech
-
-⚡ Autonomous Agent Workflow
-
----
-
-### Technology
-
-Python
-
-LangChain
-
-OpenAI API
-
-Speech Recognition
-
-Memory
-
-TTS
-
-Prompt Engineering
-
----
-
-### Current Status
-
-```text
-█████████████████░░░░░░░░░░░░
-
-65% Completed
-```
-
----
-
-
----
-
-# 💵 Fake Currency Detection
-
-<img align="right" width="280" src="https://raw.githubusercontent.com/github/explore/main/topics/opencv/opencv.png">
-
-An image-processing application designed to identify counterfeit currency notes using OpenCV and Machine Learning.
-
-### Features
-
-✔ Image Processing
-
-✔ Edge Detection
-
-✔ Feature Extraction
-
-✔ Counterfeit Classification
-
-✔ Computer Vision
-
----
-
-### Tech Stack
-
-Python
-
-OpenCV
-
-Machine Learning
-
-NumPy
-
----
-
----
-
-# 📖 Research Publication
-
-> **Book Chapter**
-
-### Multi-Disciplinary Research and Sustainable Development
-
-📚 Taylor & Francis
-
-📅 2025
-
-📖 DOI: 10.1201/9781003675242-35
-
----
-
-# 🏆 Achievements
-
-🥇 1st Prize — Python Full Stack Hackathon
-
-📖 Published Researcher — Taylor & Francis
-
-🎯 IELTS C1 (Advanced)
-
-🎓 B.Tech Computer Science Engineering
-
-
----
-
-# 🔥 GitHub Streak
-
-<p align="center">
-
-<img src="https://streak-stats.demolab.com?user=AdityaRaj2434&theme=tokyonight&hide_border=true"/>
-
-</p>
-
-
----
-
-## 🐍 Contribution Snake
+## Contribution graph
 
 <p align="center">
   <picture>
-    <source
-      media="(prefers-color-scheme: dark)"
-      srcset="https://raw.githubusercontent.com/AdityaRaj2434/AdityaRaj2434/output/github-snake-dark.svg"
-    />
-    <source
-      media="(prefers-color-scheme: light)"
-      srcset="https://raw.githubusercontent.com/AdityaRaj2434/AdityaRaj2434/output/github-snake.svg"
-    />
-    <img
-      alt="GitHub Contribution Snake"
-      src="https://raw.githubusercontent.com/AdityaRaj2434/AdityaRaj2434/output/github-snake.svg"
-    />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/AdityaRaj2434/AdityaRaj2434/output/github-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/AdityaRaj2434/AdityaRaj2434/output/github-snake.svg" />
+    <img alt="GitHub contribution snake" src="https://raw.githubusercontent.com/AdityaRaj2434/AdityaRaj2434/output/github-snake.svg" />
   </picture>
 </p>
 
----
-
-# 🌐 Connect With Me
-
-<p align="center">
-
-<a href="mailto:adirajad2629@gmail.com">
-
-<img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
-
-</a>
-
-<a href="https://linkedin.com/in/adityaraj2434">
-
-<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
-
-</a>
-
-<a href="https://github.com/AdityaRaj2434">
-
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github"/>
-
-</a>
-
-</p>
-
----
-
-# 💡 Quote
-
-<p align="center">
-
-<i>
-
-"Building AI systems that solve real-world problems—not just demos."
-
-</i>
-
-</p>
-
----
-
-<p align="center">
-
-⭐ If you like my work, consider giving a star to my repositories!
-
-</p>
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:58A6FF,100:7F5AF0&height=120&section=footer"/>
+<img src="./assets/footer.svg" alt="Building AI systems that solve real-world problems — not just demos." width="100%" />
